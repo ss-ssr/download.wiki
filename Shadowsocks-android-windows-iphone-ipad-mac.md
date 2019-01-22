@@ -1,3 +1,4 @@
+### 【各平台android/windows/iphone/ipad/mac设备Shadowsocks软件下载】
 
 ### 下载【shadowsocks-android】软件 [安卓点击下载](https://raw.githubusercontent.com/ss-ssr/download/master/shadowsocks-android.apk)
 --------------------------------
